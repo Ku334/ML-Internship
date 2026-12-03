@@ -8,11 +8,11 @@ A 12-week Machine Learning Internship covering Python, data preprocessing, explo
 - [x] Week 01: Python and Environment Setup
 - [x] Week 02: NumPy and Pandas
 - [x] Week 03: Data Visualization and EDA
-- [ ] Week 04: Machine Learning Basics and Linear Regression
-- [ ] Week 05: Logistic Regression and Classification Metrics
-- [ ] Week 06: KNN, Naive Bayes, and Decision Trees
-- [ ] Week 07: Ensembles and Support Vector Machines
-- [ ] Week 08: Model Evaluation and Tuning
+- [x] Week 04: Machine Learning Basics and Linear Regression
+- [x] Week 05: Logistic Regression and Classification Metrics
+- [x] Week 06: KNN, Naive Bayes, and Decision Trees
+- [x] Week 07: Ensembles and Support Vector Machines
+- [x] Week 08: Model Evaluation and Tuning
 - [ ] Week 09: Clustering
 - [ ] Week 10: PCA and t-SNE
 - [ ] Week 11: Anomaly Detection and Customer Segmentation
